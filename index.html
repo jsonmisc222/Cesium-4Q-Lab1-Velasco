@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title> Checkout </title>
+    </head>
+
+    <body>
+
+        <form name="checkout" action="checkout.html" onsubmit="return validateForm();">
+
+             <label for="username"> Name: </label>
+            <input type="text" name="username" id="username" required pattern="[A-Za-z\d_]*">
+
+            <br><br>
+
+            <label for="bleach"> Amount of Bleach you will purchase: </label>
+            <input type="number" name="bleach" id="bleach" required min="0" max="1"> 
+
+            <br><br>
+
+            <label for="chloroform"> Amount of Chloroform you will purchase: </label>
+            <input type="number" name="chloroform" id="chloroform" required min="0" max="1">
+
+            <br><br>
+
+            <label for="money"> Amount of payment: </label>
+            <input type="number" name="money" id="money" required min="0" max="2">
+
+            <br><br>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+
+        </form>
+ 
+        <script src="script.js"></script>
+    </body>
+</html>
